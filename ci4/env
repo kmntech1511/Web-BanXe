@@ -1,0 +1,12 @@
+CI_ENVIRONMENT = development
+
+app.baseURL = 'http://localhost:8080/'
+
+database.default.hostname = host.docker.internal
+database.default.port = 1433
+database.default.database = WebBanXeHonda
+database.default.username = webbanxe_app
+database.default.password = 'YOUR_SQL_SERVER_PASSWORD'
+database.default.DBDriver = SQLSRV
+database.default.charset = UTF-8
+database.default.encrypt = false
