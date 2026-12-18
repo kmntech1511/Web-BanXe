@@ -1,0 +1,32 @@
+# Thông tin đăng nhập cục bộ; giữ các tệp ví dụ có sẵn cho nhóm
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Các phụ thuộc được cài bởi trình quản lý gói
+vendor/
+node_modules/
+
+# Trình chỉnh sửa cục bộ và các tệp hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+
+# Nhật ký runtime và bộ nhớ đệm thử nghiệm
+*.log
+.phpunit.cache/
+.phpunit.result.cache
+
+# Các tệp dữ liệu và bản sao lưu của SQL Server; schema.sql vẫn giữ trong Git
+/database/**/*.mdf
+/database/**/*.ndf
+/database/**/*.ldf
+/database/**/*.bak
+/database/**/*.bacpac
+
+# Các ngoại lệ runtime riêng cho CI4 được giữ trong ci4/.gitignore
