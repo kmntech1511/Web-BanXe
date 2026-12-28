@@ -15,6 +15,7 @@ class Home extends BaseController
             $xeNoiBat = (new XeModel())
                 ->where('TrangThai', 1)
                 ->orderBy('NgayTao', 'DESC')
+                ->orderBy('MaXe', 'DESC')
                 ->findAll(3);
         } catch (\Throwable $exception) {
             log_message('error', 'Không tải được danh sách xe nổi bật: ' . $exception->getMessage());

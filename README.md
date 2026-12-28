@@ -108,6 +108,8 @@ Trong SSMS, dùng kết nối quản trị ở bước 3.1:
 
 Script tạo database, 8 bảng, khóa ngoại, ràng buộc, index và mã tự sinh bằng sequence. Lần đầu tạo database, các bảng chưa có dữ liệu mẫu.
 
+Để thêm xe minh họa cho trang chủ, mở và chạy tiếp [database/seed_data.sql](database/seed_data.sql) trong SSMS. Script có thể chạy lại mà không thêm trùng các mẫu xe; giá trong đó chỉ phục vụ đồ án.
+
 | Bảng | Dữ liệu |
 |---|---|
 | `DanhMuc` | Danh mục xe |
