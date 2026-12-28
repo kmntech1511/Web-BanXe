@@ -2,10 +2,28 @@
 
 namespace App\Controllers;
 
+use App\Models\XeModel;
+
 class Home extends BaseController
 {
     public function index(): string
     {
-        return view('home');
+        $xeNoiBat = [];
+        $loiTaiXe = false;
+
+        try {
+            $xeNoiBat = (new XeModel())
+                ->where('TrangThai', 1)
+                ->orderBy('NgayTao', 'DESC')
+                ->findAll(3);
+        } catch (\Throwable $exception) {
+            log_message('error', 'Không tải được danh sách xe nổi bật: ' . $exception->getMessage());
+            $loiTaiXe = true;
+        }
+
+        return view('home', [
+            'xeNoiBat' => $xeNoiBat,
+            'loiTaiXe' => $loiTaiXe,
+        ]);
     }
 }
